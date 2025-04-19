@@ -1,1 +1,3 @@
-Welcome to the mindcode wiki!
+A wiki for Mindcode.
+
+* [[Changes to Mindustry Logic]]
