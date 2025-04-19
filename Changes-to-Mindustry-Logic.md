@@ -1,0 +1,42 @@
+This wiki page documents changes to Mindustry Logic here, as they appear in the main branch. Listed are changes that affect compilers (new instructions, new properties, new built-in variables and so on).
+
+I (cardillan) will update this page on a best-effort basis when new commits appear on Mindustry's main branch. Feel free to update the page to correct inaccuracies, omissions and errors.
+
+Listed chronologically in descending order on a best-effort basis, starting from the last release of Mindustry 7 (v146). Dates link to the relevant commit.
+
+* [2025-04-18](https://github.com/Anuken/Mindustry/commit/c3e2bcf2e75ce0a2e21819342a6abc7989cb6498) New sensable property `@bufferUsage`
+* [2025-04-17](https://github.com/Anuken/Mindustry/commit/264d13f827980707a7aac6743ec02058c5ff5794) New sensable properties `@displayHeight` and `@displayWidth`, returning display size in pixels. Added to support tileable displays.
+* [2025-04-08](https://github.com/Anuken/Mindustry/commit/ba21959c15b7e3148deaa51eedb0139028128ee3) `sensor @size` returns the length of a string value.
+* [2025-04-04](https://github.com/Anuken/Mindustry/commit/923a66863183a88b1590c8c542509c221980f421) `read` can access characters within string values. An UTF-16 value of the character is returned. When index is out of range, returns `null`.
+* [2025-04-04](https://github.com/Anuken/Mindustry/commit/6a21b12b11756fd366a6cfe62e17a01da3848cc5) New sensable property `@memoryCapacity`.
+* [2025-04-04](https://github.com/Anuken/Mindustry/commit/bd0436bbffa9e64a436c5af6b37ea1383fb3685d) fixes a bug which prevented parsing of numeric literal giving the value of `-(2^31)` in any form (decimal, float, hex, binary). This value still can't be parsed when expressed as an unsigned 64bit integer (i.e. `0xFFFFFFFF80000000` or the corresponding value in binary).
+* [2025-02-09](https://github.com/Anuken/Mindustry/commit/b0f27c94bc18e756db3de6a4a73f5b6d82bebaa9) `read` and `write` can access existing variables by name (including `@counter`) from other processors.
+* [2025-02-06](https://github.com/Anuken/Mindustry/commit/108b101669dc14edd4ac4c853a12be5678114190) New sensable properties `@totalPayload` and `@payloadCapacity`, objects and units can be sensed to see whether they hold a payload contents (similarly to sensing whether they hold items/liquids).
+* [2025-02-06](https://github.com/Anuken/Mindustry/commit/9801dbdfd277009ba7553d098cb347eb65907e4f) New LogicRule `canGameOver`
+* [2025-02-05](https://github.com/Anuken/Mindustry/commit/d01bc95c05ef55e56f31c9dfccdf332d606be34a) Support for `team` in the `lookup` instruction
+* [2025-02-05](https://github.com/Anuken/Mindustry/commit/c4e25e312f36b1dfaa4dc48fbc080960c7a1ff56) New `printchar` instruction. Takes either a number, which is converted to an UTF-16 character and printed, or a Mindustry content, in which case the corresponding icon is printed.
+* [2025-02-04](https://github.com/Anuken/Mindustry/commit/a2f196a50e0bd0692da57b4ba7d53b76ec2302c4) New LogicRule `unitMineSpeed`
+* [2024-11-29](https://github.com/Anuken/Mindustry/commit/18955d6604ed7af440108e474ddd220f2477c3ed) Change in displaying numbers (affects emulators and compile-time evaluation of `print` instructions)
+* [2024-08-06](https://github.com/Anuken/Mindustry/commit/bace523de4302ac35ed81821d8661abb237a0605) New argument to the `playsound` instruction
+* [2024-08-03](https://github.com/Anuken/Mindustry/commit/27f20b7a363526d5511b29387f1287c12a28494c) New parameter to the `message` instruction
+* [2024-07-07](https://github.com/Anuken/Mindustry/commit/82bcf5966ebffbe6a8ba47b2928f5fe17ee2bdf0) New sensable properties `@currentAmmoType`, `@velocityX`, `@velocityY`. New LogicRule `dragMultiplier`.
+* [2024-06-16](https://github.com/Anuken/Mindustry/commit/58dbc5104f17858558262c69b482e35ad5bfcb4b) New `clientdata` instruction
+* [2024-06-16](https://github.com/Anuken/Mindustry/commit/56b0deb9100bcd20a2aa09894581b3f8f1876f27) Removed `@solid` variable, new sensable property `@solid`.
+* [2024-04-12](https://github.com/Anuken/Mindustry/commit/780f13be57ba98f4fd8c4d9ad9c2cfbcc9c261a5) New instruction `playsound`
+* [2024-03-30](https://github.com/Anuken/Mindustry/commit/a8588c38b404d9067148efa176aa792bffafb8cd) New instructions `weathersense`, `weatherset`
+* [2024-03-03](https://github.com/Anuken/Mindustry/commit/f18a61d579a1bb11bff16f5261bf7e7d3ec35b07) `@shield` is a settable property (world processor)
+* [2024-02-06](https://github.com/Anuken/Mindustry/commit/e3b24ac9800436893df09a008972ffaa62470415) New `draw` subcommands `translate`, `rotate`, `scale`, `reset`.
+* [2024-02-02](https://github.com/Anuken/Mindustry/commit/e1a5484074be243bb4418f7f010b791c22678a98) Mods can add effects
+* [2024-01-31](https://github.com/Anuken/Mindustry/commit/6a429184aafa2097d8aaa8b5f2e777752f365acd) Added new markers (Quad) and marker properties (`posi`, `uvi`, `colori`)
+* [2024-01-20](https://github.com/Anuken/Mindustry/commit/9d4f5ff87ccf977d181e2db9e9023d00e6ed2290) Fixes wait instruction inconsistency
+* [2023-12-15](https://github.com/Anuken/Mindustry/commit/8ab37c5ce44ae04b8263511f709592d5310455bf) Various updates to markers (branch merge)
+* [2023-12-12](https://github.com/Anuken/Mindustry/commit/68b06fdea695603b759c255759af684f6bee42c1) Allow fetching unitCount by type, and buildCount without type
+* [2023-12-02](https://github.com/Anuken/Mindustry/commit/862d3153d94f620e1793177b7e6d4752a999dd24) New `format` and `localeprint` instructions, various networking logic updates
+* [2023-11-23](https://github.com/Anuken/Mindustry/commit/5f06ce0bff9a9495d4ec6740914b8970cae774ba) New `draw print` variant for graphical output of the text buffer
+* [2023-10-31](https://github.com/Anuken/Mindustry/commit/1d051b5c16447c60fea71664c2817b7d668fd85c) New property `@armor`, properties `@speed`, `@armor`, `@health` made settable
+* [2023-10-06](https://github.com/Anuken/Mindustry/commit/84dc5550ab647bba578ee70ef111182c11ea7047) `wait` instruction yields execution, new parameter for `message` to return status
+* [2023-09-28](https://github.com/Anuken/Mindustry/commit/4ddd1f7ca066ccf15c3880f00dfde275b0928bcb) New camera position properties (`@cameraX`, `@cameraY`, `@cameraWidth`, `@cameraHeight`)
+* [2023-09-27](https://github.com/Anuken/Mindustry/commit/8c777e79fa28385b28c1a753bbb7a5fb5d0a440c) New `marker` instruction (later supplanted by `makemarker` and `setmarker`)
+* [2023-09-21](https://github.com/Anuken/Mindustry/commit/78b4d366ccc21af04560a74ac2195e6ffdfdee26) New `explosion` parameter `effect`
+* [2023-09-20](https://github.com/Anuken/Mindustry/commit/cc4efdd4281960b99c8388987f0b5ed338a18731) Prevent objects from being set to `@counter`
+* [2023-09-12](https://github.com/Anuken/Mindustry/commit/be525df065b0dea93c57b0a4020eb1835fa023d9) New LogicRule `ban`, `unban`
