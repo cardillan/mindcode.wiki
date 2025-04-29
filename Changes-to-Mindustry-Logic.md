@@ -4,6 +4,7 @@ I (cardillan) will update this page on a best-effort basis when new commits appe
 
 Listed chronologically in descending order on a best-effort basis, starting from the last release of Mindustry 7 (v146). Dates link to the relevant commit.
 
+* [2025-04-28](https://github.com/Anuken/Mindustry/commit/0fca48b627c3776d613103c95b71dc61918bc0fc) Mlog parser now recognizes the `0xFFFFFFFF80000000` literal and the corresponding value in binary representation (i.e. `Integer.MIN_VALUE`). The only unparseable numbers left are `-9223372036854775808` (i.e. `Long.MIN_VALUE`) in any representation, values from `0x8000000000000001` to `0x800000000000000F` in hexadecimal representation and the value `0b1000000000000000000000000000000000000000000000000000000000000001` in binary representation.
 * [2025-04-19](https://github.com/Anuken/Mindustry/commit/757188b270388c705f80bae2782aec93e81c8e74) Color literals for named colors (e.g. `%[red]`).
 * [2025-04-18](https://github.com/Anuken/Mindustry/commit/c3e2bcf2e75ce0a2e21819342a6abc7989cb6498) New sensable property `@bufferUsage`. The property returns the number of commands in the graphics buffer of a display.
 * [2025-04-17](https://github.com/Anuken/Mindustry/commit/264d13f827980707a7aac6743ec02058c5ff5794) New sensable properties `@displayHeight` and `@displayWidth`, returning display size in pixels. Added to support tileable displays.
