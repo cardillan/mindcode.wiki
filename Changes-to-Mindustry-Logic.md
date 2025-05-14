@@ -4,7 +4,8 @@ I (cardillan) will update this page on a best-effort basis when new commits appe
 
 Listed chronologically in descending order on a best-effort basis, starting from the last release of Mindustry 7 (v146). Dates link to the relevant commit.
 
-* [2025-05-12](https://github.com/Anuken/Mindustry/commit/9730bbd58d002a23f98cf5cc7efd7013fec686bb) New `op sign` instruction. Returns `0` only when the operand is strictly equal to `0`, `-1` for negative and `1` for positive numbers.
+* [2025-05-14](https://github.com/Anuken/Mindustry/commit/f99153e2efb56a15dec83c959a6820c3cd925589) New operation `op round`. Rounds the value to the nearest integer.
+* [2025-05-12](https://github.com/Anuken/Mindustry/commit/9730bbd58d002a23f98cf5cc7efd7013fec686bb) New operation `op sign`. Returns `0` only when the operand is strictly equal to `0`, `-1` for negative and `1` for positive numbers.
 * [2025-05-11](https://github.com/Anuken/Mindustry/commit/159813a7fdd6a45b18bd9244e83a2117284938da) New `unpackcolor` instruction.
 * [2025-05-08](https://github.com/Anuken/Mindustry/commit/34151f13d6924140343150fd1e41a00c0c877668) The `@counter` is set back to numeric value at the start of the execution of each instruction. It is now impossible to assign `null` or an object value to `@counter` in any way - all such assignments (regardless of the actual assignment mechanism) are effectively ignored.
 * [2025-04-28](https://github.com/Anuken/Mindustry/commit/0fca48b627c3776d613103c95b71dc61918bc0fc) Mlog parser now recognizes the `0xFFFFFFFF80000000` literal and the corresponding value in binary representation (i.e. `Integer.MIN_VALUE`). The only unparseable numbers left are `-9223372036854775808` (i.e. `Long.MIN_VALUE`) in any representation, values from `0x8000000000000001` to `0x800000000000000F` in hexadecimal representation and the value `0b1000000000000000000000000000000000000000000000000000000000000001` in binary representation.
