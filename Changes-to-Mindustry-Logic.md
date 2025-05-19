@@ -23,6 +23,7 @@ Listed chronologically in descending order on a best-effort basis, starting from
 * [2025-02-05](https://github.com/Anuken/Mindustry/commit/c4e25e312f36b1dfaa4dc48fbc080960c7a1ff56) New `printchar` instruction. Takes either a number, which is converted to an UTF-16 character and printed, or a Mindustry content, in which case the corresponding icon is printed.
 * [2025-02-04](https://github.com/Anuken/Mindustry/commit/a2f196a50e0bd0692da57b4ba7d53b76ec2302c4) New LogicRule `unitMineSpeed`
 * [2024-11-29](https://github.com/Anuken/Mindustry/commit/18955d6604ed7af440108e474ddd220f2477c3ed) Change in displaying numbers (affects emulators and compile-time evaluation of `print` instructions)
+* [2024-09-15](https://github.com/Anuken/Mindustry/commit/aafdd35796bca850054199499d06ff4aed92b8f5) New `ulocate` building type `shield`.
 * [2024-08-06](https://github.com/Anuken/Mindustry/commit/bace523de4302ac35ed81821d8661abb237a0605) New argument to the `playsound` instruction
 * [2024-08-03](https://github.com/Anuken/Mindustry/commit/27f20b7a363526d5511b29387f1287c12a28494c) New parameter to the `message` instruction
 * [2024-07-07](https://github.com/Anuken/Mindustry/commit/82bcf5966ebffbe6a8ba47b2928f5fe17ee2bdf0) New sensable properties `@currentAmmoType`, `@velocityX`, `@velocityY`. New LogicRule `dragMultiplier`.
