@@ -4,6 +4,7 @@ I (cardillan) will update this page on a best-effort basis when new commits appe
 
 Listed chronologically in descending order on a best-effort basis, starting from the last release of Mindustry 7 (v146). Dates link to the relevant commit.
 
+* [2025-06-14](https://github.com/Anuken/Mindustry/commit/981e954c61b9dc0b09da731dafef8edd9da563dc) New sensable property `@operations`. Returns the number of `drawflush` operations on a display since map reload (allows detecting the display needs to be redrawn).
 * [2025-06-02](https://github.com/Anuken/Mindustry/commit/ea333a0a63e8dbca8d4c1c9d0ea89a8f5667a1d0) Two new operations: `op emod result a b` computes `a` modulo `b`, always returning a positive number; `op ushr result a b` computes an unsigned right-shift.
 * [2025-05-25](https://github.com/Anuken/Mindustry/commit/e0940ee31adb0daae97fb2e3cba14cf704269c18) New operation `op logn result a b`. Computes the logarithm of `a` in base `b`.
 * [2025-05-14](https://github.com/Anuken/Mindustry/commit/f99153e2efb56a15dec83c959a6820c3cd925589) New operation `op round`. Rounds the value to the nearest integer.
