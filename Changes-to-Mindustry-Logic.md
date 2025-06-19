@@ -40,7 +40,7 @@ Listed chronologically in descending order on a best-effort basis, starting from
 * [2024-01-31](https://github.com/Anuken/Mindustry/commit/6a429184aafa2097d8aaa8b5f2e777752f365acd) Added new markers (Quad) and marker properties (`posi`, `uvi`, `colori`)
 * [2024-01-20](https://github.com/Anuken/Mindustry/commit/9d4f5ff87ccf977d181e2db9e9023d00e6ed2290) Fixes wait instruction inconsistency
 * [2023-12-15](https://github.com/Anuken/Mindustry/commit/8ab37c5ce44ae04b8263511f709592d5310455bf) Various updates to markers (branch merge)
-* [2023-12-12](https://github.com/Anuken/Mindustry/commit/68b06fdea695603b759c255759af684f6bee42c1) Allow fetching unitCount by type, and buildCount without type
+* [2023-12-12](https://github.com/Anuken/Mindustry/commit/68b06fdea695603b759c255759af684f6bee42c1) Allow fetching `unitCount` by type, and `buildCount` without type
 * [2023-12-02](https://github.com/Anuken/Mindustry/commit/862d3153d94f620e1793177b7e6d4752a999dd24) New `format` and `localeprint` instructions, various networking logic updates
 * [2023-11-23](https://github.com/Anuken/Mindustry/commit/5f06ce0bff9a9495d4ec6740914b8970cae774ba) New `draw print` variant for graphical output of the text buffer
 * [2023-10-31](https://github.com/Anuken/Mindustry/commit/1d051b5c16447c60fea71664c2817b7d668fd85c) New property `@armor`, properties `@speed`, `@armor`, `@health` made settable
