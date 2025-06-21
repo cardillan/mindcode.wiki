@@ -4,6 +4,8 @@ I (cardillan) will update this page on a best-effort basis when new commits appe
 
 Listed chronologically in descending order on a best-effort basis, starting from the last release of Mindustry 7 (v146). Dates link to the relevant commit.
 
+* [2025-06-17](https://github.com/Anuken/Mindustry/commit/0185b08ca766bfede446376f9de43bde7b98fd03) `read` and `write` can access individual canvas pixels.
+* [2025-06-15](https://github.com/Anuken/Mindustry/commit/c27eac9bedea0ee883c16bfa62fe7da91084bfee) New marker property `outline`.
 * [2025-06-14](https://github.com/Anuken/Mindustry/commit/981e954c61b9dc0b09da731dafef8edd9da563dc) New sensable property `@operations`. Returns the number of `drawflush` operations on a display since map reload (allows detecting the display needs to be redrawn).
 * [2025-06-02](https://github.com/Anuken/Mindustry/commit/ea333a0a63e8dbca8d4c1c9d0ea89a8f5667a1d0) Two new operations: `op emod result a b` computes `a` modulo `b`, always returning a positive number; `op ushr result a b` computes an unsigned right-shift.
 * [2025-05-25](https://github.com/Anuken/Mindustry/commit/e0940ee31adb0daae97fb2e3cba14cf704269c18) New operation `op logn result a b`. Computes the logarithm of `a` in base `b`.
@@ -16,7 +18,7 @@ Listed chronologically in descending order on a best-effort basis, starting from
 * [2025-04-18](https://github.com/Anuken/Mindustry/commit/c3e2bcf2e75ce0a2e21819342a6abc7989cb6498) New sensable property `@bufferUsage`. The property returns the number of commands in the graphics buffer of a display.
 * [2025-04-17](https://github.com/Anuken/Mindustry/commit/264d13f827980707a7aac6743ec02058c5ff5794) New sensable properties `@displayHeight` and `@displayWidth`, returning display size in pixels. Added to support tileable displays.
 * [2025-04-08](https://github.com/Anuken/Mindustry/commit/ba21959c15b7e3148deaa51eedb0139028128ee3) `sensor @size` returns the length of a string value.
-* [2025-04-04](https://github.com/Anuken/Mindustry/commit/923a66863183a88b1590c8c542509c221980f421) `read` can access characters within string values. An UTF-16 value of the character is returned. When index is out of range, returns `null`.
+* [2025-04-04](https://github.com/Anuken/Mindustry/commit/923a66863183a88b1590c8c542509c221980f421) `read` can access characters within string values. A UTF-16 value of the character is returned. When index is out of range, returns `null`.
 * [2025-04-04](https://github.com/Anuken/Mindustry/commit/6a21b12b11756fd366a6cfe62e17a01da3848cc5) New sensable property `@memoryCapacity`.
 * [2025-04-04](https://github.com/Anuken/Mindustry/commit/bd0436bbffa9e64a436c5af6b37ea1383fb3685d) fixes a bug which prevented parsing of numeric literal giving the value of `-(2^31)` in any form (decimal, float, hex, binary). This value still can't be parsed when expressed as an unsigned 64bit integer (i.e. `0xFFFFFFFF80000000` or the corresponding value in binary).
 * [2025-02-09](https://github.com/Anuken/Mindustry/commit/b0f27c94bc18e756db3de6a4a73f5b6d82bebaa9) `read` and `write` can access existing variables by name (including `@counter`) from other processors.
@@ -37,7 +39,7 @@ Listed chronologically in descending order on a best-effort basis, starting from
 * [2024-03-03](https://github.com/Anuken/Mindustry/commit/f18a61d579a1bb11bff16f5261bf7e7d3ec35b07) `@shield` is a settable property (world processor)
 * [2024-02-06](https://github.com/Anuken/Mindustry/commit/e3b24ac9800436893df09a008972ffaa62470415) New `draw` subcommands `translate`, `rotate`, `scale`, `reset`.
 * [2024-02-02](https://github.com/Anuken/Mindustry/commit/e1a5484074be243bb4418f7f010b791c22678a98) Mods can add effects
-* [2024-01-31](https://github.com/Anuken/Mindustry/commit/6a429184aafa2097d8aaa8b5f2e777752f365acd) Added new markers (Quad) and marker properties (`posi`, `uvi`, `colori`)
+* [2024-01-31](https://github.com/Anuken/Mindustry/commit/6a429184aafa2097d8aaa8b5f2e777752f365acd) Added new markers (`quad`) and marker properties (`posi`, `uvi`, `colori`)
 * [2024-01-20](https://github.com/Anuken/Mindustry/commit/9d4f5ff87ccf977d181e2db9e9023d00e6ed2290) Fixes wait instruction inconsistency
 * [2023-12-15](https://github.com/Anuken/Mindustry/commit/8ab37c5ce44ae04b8263511f709592d5310455bf) Various updates to markers (branch merge)
 * [2023-12-12](https://github.com/Anuken/Mindustry/commit/68b06fdea695603b759c255759af684f6bee42c1) Allow fetching `unitCount` by type, and `buildCount` without type
