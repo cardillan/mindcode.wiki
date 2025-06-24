@@ -4,6 +4,7 @@ I (cardillan) will update this page on a best-effort basis when new commits appe
 
 Listed chronologically in descending order on a best-effort basis, starting from the last release of Mindustry 7 (v146). Dates link to the relevant commit.
 
+* [2025-06-22](https://github.com/Anuken/Mindustry/commit/289889a68566cf70444e622f029e3468154047d8) Small fixes to the `read`/`write` canvas access: reading from invalid pixel index now returns `null` and the value to write is converted to an integer properly if it is an object. Note that the write will silently fail if the pixel value is out of range (0 to 7).
 * [2025-06-17](https://github.com/Anuken/Mindustry/commit/0185b08ca766bfede446376f9de43bde7b98fd03) `read` and `write` can access individual canvas pixels.
 * [2025-06-15](https://github.com/Anuken/Mindustry/commit/c27eac9bedea0ee883c16bfa62fe7da91084bfee) New marker property `outline`.
 * [2025-06-14](https://github.com/Anuken/Mindustry/commit/981e954c61b9dc0b09da731dafef8edd9da563dc) New sensable property `@operations`. Returns the number of `drawflush` operations on a display since map reload (allows detecting the display needs to be redrawn).
