@@ -4,7 +4,9 @@ I (cardillan) will update this page on a best-effort basis when new commits appe
 
 Listed chronologically in descending order on a best-effort basis, starting from the last release of Mindustry 7 (v146). Dates link to the relevant commit.
 
-* [2025-07-02](https://github.com/Anuken/Mindustry/commit/835c8b4a6ce5c92260036f052b89d75b18e9f58d) The text alignment in `draw print` is no longer an instruction keyword, but a variable. Supported alignments are mlog variables, such as `@bottomLeft` or `@center`. 
+* [2025-07-06](https://github.com/Anuken/Mindustry/commit/3d3507dec94b122e34b58a221f5eac8a57771453) the `control` instruction can control any block in the processor's range, not just blocks directly linked to it.  
+* [2025-07-03](https://github.com/Anuken/Mindustry/commit/0852a61caad509ab80e55492a64cf901dcd76220) `read` can access individual characters within a message block. A UTF-16 value of the character is returned. When the index is out of range, returns `null`.
+* [2025-07-02](https://github.com/Anuken/Mindustry/commit/835c8b4a6ce5c92260036f052b89d75b18e9f58d) The text alignment in `draw print` is no longer an instruction keyword, but a variable. Supported alignments are mlog variables, such as `@bottomLeft` or `@center`.
 * [2025-07-02](https://github.com/Anuken/Mindustry/commit/b3050c299d6b0118ef8dfaa768c7bb759f3cc294) New `select` instruction (a ternary operator).
 * [2025-06-22](https://github.com/Anuken/Mindustry/commit/289889a68566cf70444e622f029e3468154047d8) Small fixes to the `read`/`write` canvas access: reading from invalid pixel index now returns `null` and the value to write is converted to an integer properly if it is an object. Note that the `write` will silently fail if the pixel value is out of range (0 to 7).
 * [2025-06-17](https://github.com/Anuken/Mindustry/commit/0185b08ca766bfede446376f9de43bde7b98fd03) `read` and `write` can access individual canvas pixels.
@@ -21,7 +23,7 @@ Listed chronologically in descending order on a best-effort basis, starting from
 * [2025-04-18](https://github.com/Anuken/Mindustry/commit/c3e2bcf2e75ce0a2e21819342a6abc7989cb6498) New sensable property `@bufferUsage`. The property returns the number of commands in the graphics buffer of a display.
 * [2025-04-17](https://github.com/Anuken/Mindustry/commit/264d13f827980707a7aac6743ec02058c5ff5794) New sensable properties `@displayHeight` and `@displayWidth`, returning display size in pixels. Added to support tileable displays.
 * [2025-04-08](https://github.com/Anuken/Mindustry/commit/ba21959c15b7e3148deaa51eedb0139028128ee3) `sensor @size` returns the length of a string value.
-* [2025-04-04](https://github.com/Anuken/Mindustry/commit/923a66863183a88b1590c8c542509c221980f421) `read` can access characters within string values. A UTF-16 value of the character is returned. When index is out of range, returns `null`.
+* [2025-04-04](https://github.com/Anuken/Mindustry/commit/923a66863183a88b1590c8c542509c221980f421) `read` can access characters within string values. A UTF-16 value of the character is returned. When the index is out of range, returns `null`.
 * [2025-04-04](https://github.com/Anuken/Mindustry/commit/6a21b12b11756fd366a6cfe62e17a01da3848cc5) New sensable property `@memoryCapacity`.
 * [2025-04-04](https://github.com/Anuken/Mindustry/commit/bd0436bbffa9e64a436c5af6b37ea1383fb3685d) fixes a bug which prevented parsing of numeric literal giving the value of `-(2^31)` in any form (decimal, float, hex, binary). This value still can't be parsed when expressed as an unsigned 64bit integer (i.e. `0xFFFFFFFF80000000` or the corresponding value in binary).
 * [2025-02-09](https://github.com/Anuken/Mindustry/commit/b0f27c94bc18e756db3de6a4a73f5b6d82bebaa9) `read` and `write` can access existing variables by name (including `@counter`) from other processors.
