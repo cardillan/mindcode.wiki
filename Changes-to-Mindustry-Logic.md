@@ -6,14 +6,17 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
-* [2025-07-10](https://github.com/Anuken/Mindustry/commit/26b349e5dde7d14dc4ce69b0d8efcbcdd65133ed) the `@bufferUsage` LAccess property has been renamed to `@bufferSize`.
+* [2025-07-18](https://github.com/Anuken/Mindustry/commit/549fa1a065a021b1c2530b38a475bdc764ba4790) Assigning a non-numeric value to `@counter` is now effectively ignored.
+* [2025-07-10](https://github.com/Anuken/Mindustry/commit/1283355f300548f7fcc35db834ceabe435ba4f5e) the `@bufferUsage` LAccess property has been renamed to `@bufferSize`.
 * [2025-07-10](https://github.com/Anuken/Mindustry/commit/26b349e5dde7d14dc4ce69b0d8efcbcdd65133ed) the `read` and `write` instruction now recognize the `LReadable` and `LWritable` interface, making is possible for mods to integrate their objects with `read`/`write` logic.
 * [2025-07-06](https://github.com/Anuken/Mindustry/commit/3d3507dec94b122e34b58a221f5eac8a57771453) the `control` instruction can control any block in the processor's range, not just blocks directly linked to it.
 * [2025-07-03](https://github.com/Anuken/Mindustry/commit/0852a61caad509ab80e55492a64cf901dcd76220) `read` can access individual characters within a message block. A UTF-16 value of the character is returned. When the index is out of range, returns `null`. The size of the text in the message box can be sensed using `@bufferUsage`.
 * [2025-07-02](https://github.com/Anuken/Mindustry/commit/835c8b4a6ce5c92260036f052b89d75b18e9f58d)
   * The text alignment in `draw print` is no longer an instruction keyword, but a variable. Supported alignments are mlog variables, such as `@bottomLeft` or `@center`.
-  * New marker properties `textAlign` and `lineAlign`. 
-* [2025-07-02](https://github.com/Anuken/Mindustry/commit/b3050c299d6b0118ef8dfaa768c7bb759f3cc294) New `select` instruction (a ternary operator).
+  * New marker properties `textAlign` and `lineAlign`.
+* [2025-07-02](https://github.com/Anuken/Mindustry/commit/b3050c299d6b0118ef8dfaa768c7bb759f3cc294)
+  * New `select` instruction (a ternary operator).
+  * Assigning a non-numeric value to `@counter` now sets the `@counter` to the numeric part of the value assigned, leading to generally undefined behavior. 
 * [2025-06-22](https://github.com/Anuken/Mindustry/commit/289889a68566cf70444e622f029e3468154047d8) Small fixes to the `read`/`write` canvas access: reading from invalid pixel index now returns `null` and the value to write is converted to an integer properly if it is an object. Note that the `write` will silently fail if the pixel value is out of range (0 to 7).
 * [2025-06-17](https://github.com/Anuken/Mindustry/commit/0185b08ca766bfede446376f9de43bde7b98fd03) `read` and `write` can access individual canvas pixels.
 * [2025-06-15](https://github.com/Anuken/Mindustry/commit/c27eac9bedea0ee883c16bfa62fe7da91084bfee) New marker property `outline`.
