@@ -6,6 +6,10 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
+No changes yet.
+
+### 2025-07-23 [v8 Build 150 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v150)
+
 * [2025-07-18](https://github.com/Anuken/Mindustry/commit/549fa1a065a021b1c2530b38a475bdc764ba4790) Assigning a non-numeric value to `@counter` is now effectively ignored.
 * [2025-07-10](https://github.com/Anuken/Mindustry/commit/1283355f300548f7fcc35db834ceabe435ba4f5e) the `@bufferUsage` LAccess property has been renamed to `@bufferSize`.
 * [2025-07-10](https://github.com/Anuken/Mindustry/commit/26b349e5dde7d14dc4ce69b0d8efcbcdd65133ed) the `read` and `write` instruction now recognize the `LReadable` and `LWritable` interface, making is possible for mods to integrate their objects with `read`/`write` logic.
