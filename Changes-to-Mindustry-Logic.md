@@ -8,6 +8,10 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 No changes yet.
 
+### 2025-07-26 [v8 Build 150.1 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v150.1)
+
+No changes.
+
 ### 2025-07-23 [v8 Build 150 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v150)
 
 * [2025-07-18](https://github.com/Anuken/Mindustry/commit/549fa1a065a021b1c2530b38a475bdc764ba4790) Assigning a non-numeric value to `@counter` is now effectively ignored.
