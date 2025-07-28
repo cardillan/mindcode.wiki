@@ -6,7 +6,7 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
-No changes yet.
+* [2025-07-27](https://github.com/Anuken/Mindustry/commit/9cb3481ef20fc8fe72695612a4598c63a3b838c8) Ability to sense building requirement on block types (e.g., `@air-factory.@copper` returns the amount of copper needed to build the air factory). Returned values respect the game settings (infinite resources and build cost multiplier). 
 
 ### 2025-07-26 [v8 Build 150.1 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v150.1)
 
