@@ -6,7 +6,8 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
-* [2025-07-27](https://github.com/Anuken/Mindustry/commit/9cb3481ef20fc8fe72695612a4598c63a3b838c8) Ability to sense building requirement on block types (e.g., `@air-factory.@copper` returns the amount of copper needed to build the air factory). Returned values respect the game settings (infinite resources and build cost multiplier). 
+* [2025-08-01](https://github.com/Anuken/Mindustry/commit/0320ccbccd1d257d359b0b94d98150db5fab74cb) Change to the schematic file format (support for content ID mapping).
+* [2025-07-27](https://github.com/Anuken/Mindustry/commit/9cb3481ef20fc8fe72695612a4598c63a3b838c8) Ability to sense building requirement on block types (e.g., `@air-factory.@copper` returns the amount of copper needed to build the air factory). Returned values respect the game settings (infinite resources and build cost multiplier).
 
 ### 2025-07-26 [v8 Build 150.1 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v150.1)
 
@@ -24,7 +25,7 @@ No changes.
   * New marker properties `textAlign` and `lineAlign`.
 * [2025-07-02](https://github.com/Anuken/Mindustry/commit/b3050c299d6b0118ef8dfaa768c7bb759f3cc294)
   * New `select` instruction (a ternary operator).
-  * Assigning a non-numeric value to `@counter` now sets the `@counter` to the numeric part of the value assigned, leading to generally undefined behavior. 
+  * Assigning a non-numeric value to `@counter` now sets the `@counter` to the numeric part of the value assigned, leading to generally undefined behavior.
 * [2025-06-22](https://github.com/Anuken/Mindustry/commit/289889a68566cf70444e622f029e3468154047d8) Small fixes to the `read`/`write` canvas access: reading from invalid pixel index now returns `null` and the value to write is converted to an integer properly if it is an object. Note that the `write` will silently fail if the pixel value is out of range (0 to 7).
 * [2025-06-17](https://github.com/Anuken/Mindustry/commit/0185b08ca766bfede446376f9de43bde7b98fd03) `read` and `write` can access individual canvas pixels.
 * [2025-06-15](https://github.com/Anuken/Mindustry/commit/c27eac9bedea0ee883c16bfa62fe7da91084bfee) New marker property `outline`.
