@@ -6,6 +6,14 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
+No changes.
+
+### 2025-08-25 [v8 Build 151.1 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v151.1)
+
+No changes.
+
+### 2025-08-25 [v8 Build 151 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v151)
+
 * [2025-08-01](https://github.com/Anuken/Mindustry/commit/0320ccbccd1d257d359b0b94d98150db5fab74cb) Extension of the schematic file format (support for content ID mapping). The change is backwards compatible (older versions of Mindustry ignore the content map when present.)
 * [2025-07-27](https://github.com/Anuken/Mindustry/commit/9cb3481ef20fc8fe72695612a4598c63a3b838c8) Ability to sense building requirement on block types (e.g., `@air-factory.@copper` returns the amount of copper needed to build the air factory). Returned values respect the game settings (infinite resources and build cost multiplier).
 
