@@ -9,7 +9,7 @@ Listed chronologically in descending order on a best-effort basis, starting from
 * [2025-12-28](https://github.com/Anuken/Mindustry/commit/1a89fc9f8e441f746849341b5486343aab72a901) Allows displays to be used with `draw image` (draws the contents of another display on the current one).
 * [2025-12-28](https://github.com/Anuken/Mindustry/commit/59c3b18a6f53edffbb3422c646ac6e0d3bf3dbf1) Allows textures/quad markers to use content or logic displays as their texture.
 
-### 2025-12-18 [v8 Build 154.3 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v154.3)
+### 2025-12-21 [v8 Build 154.3 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v154.3)
 
 * [2025-12-19](https://github.com/Anuken/Mindustry/commit/b84d12407fb64be5941fee2bdd572adb5ca20b47) New `ucontrol deconstruct x y` instruction for deconstructing blocks. Requires the `logicUnitDeconstruct` game rule to be set (either use the GUI settings, or open the console and run `Vars.state.rules.logicUnitDeconstruct = true;`).
 
