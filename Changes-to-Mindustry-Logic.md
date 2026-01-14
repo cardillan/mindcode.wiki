@@ -6,6 +6,7 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
+* [2026-01-14](https://github.com/Anuken/Mindustry/commit/120fe619809ccefa0144fe04a5046f7c006e9a79) A `wait` instruction with a zero argument yields (ends the execution of the current tick), but is not executed again. Before this change, `wait 0` didn't yield and was equivalent to a `noop`.
 * [2025-12-28](https://github.com/Anuken/Mindustry/commit/1a89fc9f8e441f746849341b5486343aab72a901) Allows displays to be used with `draw image` (draws the contents of another display on the current one).
 * [2025-12-28](https://github.com/Anuken/Mindustry/commit/59c3b18a6f53edffbb3422c646ac6e0d3bf3dbf1) Allows textures/quad markers to use content or logic displays as their texture.
 
@@ -63,7 +64,7 @@ No changes.
 * [2025-04-04](https://github.com/Anuken/Mindustry/commit/923a66863183a88b1590c8c542509c221980f421) `read` can access characters within string values. A UTF-16 value of the character is returned. When the index is out of range, returns `null`.
 * [2025-04-04](https://github.com/Anuken/Mindustry/commit/6a21b12b11756fd366a6cfe62e17a01da3848cc5) New sensable property `@memoryCapacity`.
 * [2025-04-04](https://github.com/Anuken/Mindustry/commit/bd0436bbffa9e64a436c5af6b37ea1383fb3685d) fixes a bug which prevented parsing of numeric literal giving the value of `-(2^31)` in any form (decimal, float, hex, binary). This value still can't be parsed when expressed as an unsigned 64bit integer (i.e. `0xFFFFFFFF80000000` or the corresponding value in binary).
-* [2025-03-04](https://github.com/Anuken/Mindustry/commit/96ca7f797fd0f1028e603a8b0d86bb46eb463a1d) instruction scheduling change: all the accumulator capacity is used in each tick. 
+* [2025-03-04](https://github.com/Anuken/Mindustry/commit/96ca7f797fd0f1028e603a8b0d86bb46eb463a1d) instruction scheduling change: all the accumulator capacity is used in each tick.
 * [2025-02-09](https://github.com/Anuken/Mindustry/commit/b0f27c94bc18e756db3de6a4a73f5b6d82bebaa9) `read` and `write` can access existing variables by name (including `@counter`) from other processors.
 * [2025-02-06](https://github.com/Anuken/Mindustry/commit/108b101669dc14edd4ac4c853a12be5678114190) New sensable properties `@totalPayload` and `@payloadCapacity`, objects and units can be sensed to see whether they hold a payload contents (similarly to sensing whether they hold items/liquids).
 * [2025-02-06](https://github.com/Anuken/Mindustry/commit/9801dbdfd277009ba7553d098cb347eb65907e4f) New LogicRule `canGameOver`
