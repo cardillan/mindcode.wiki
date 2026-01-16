@@ -6,6 +6,8 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
+* [2026-01-16](https://github.com/Anuken/Mindustry/commit/f4fb105adc6e815eb1709ee70e382638626c64ab) The instruction accumulator is not decreased when an instruction yields. Guarantees that a `wait` instruction with a non-zero argument accumulates the number of instructions corresponding to the length of the wait to be run on the next frame update, regardless of the frame rate.  
+* [2026-01-15](https://github.com/Anuken/Mindustry/commit/f0186853ecd8743138c3cae6f2e170b709b8ed1d) New sensable LAccess property `@maxUnits`. Returns the maximum number of units that a team can have. Can only be sensed from cores.
 * [2026-01-14](https://github.com/Anuken/Mindustry/commit/120fe619809ccefa0144fe04a5046f7c006e9a79) A `wait` instruction with a zero argument yields (ends the execution of the current tick), but is not executed again. Before this change, `wait 0` didn't yield and was equivalent to a `noop`.
 * [2025-12-28](https://github.com/Anuken/Mindustry/commit/1a89fc9f8e441f746849341b5486343aab72a901) Allows displays to be used with `draw image` (draws the contents of another display on the current one).
 * [2025-12-28](https://github.com/Anuken/Mindustry/commit/59c3b18a6f53edffbb3422c646ac6e0d3bf3dbf1) Allows textures/quad markers to use content or logic displays as their texture.
