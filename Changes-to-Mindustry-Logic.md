@@ -1,4 +1,4 @@
-This wiki page documents changes to Mindustry Logic here, as they appear in the main branch. Listed are changes that affect compilers (new instructions, new properties, new built-in variables and so on).
+This wiki page documents changes to Mindustry Logic here, as they appear in the main branch. Listed are changes that affect compilers (new instructions, new properties, new built-in variables and so on). Minor bug fixes, especially when the bug hasn't been part of a release, aren't included. 
 
 I (cardillan) will update this page on a best-effort basis when new commits appear on Mindustry's main branch. Feel free to update the page to correct inaccuracies, omissions and errors, or use the [discussion page](https://github.com/cardillan/mindcode/discussions/217) for discussions.
 
@@ -6,7 +6,10 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
-* [2026-01-16](https://github.com/Anuken/Mindustry/commit/f4fb105adc6e815eb1709ee70e382638626c64ab) The instruction accumulator is not decreased when an instruction yields. Guarantees that a `wait` instruction with a non-zero argument accumulates the number of instructions corresponding to the length of the wait to be run on the next frame update, regardless of the frame rate.  
+* [2026-02-08](https://github.com/Anuken/Mindustry/commit/47d28c0d20aada30b9a3a32f39e122ba0e3e14cb) New sensable LAccess properties `@buildX`, `@buildY`, `@building`, `@breaking`, `@selectedBlock` and `@selectedRotation`.
+* [2026-02-07](https://github.com/Anuken/Mindustry/commit/67d3a9feb00571fd9f29ed43daca0daa4cfd0cb2) Added the ability to run code on a map objective completion (note this means the code runs without a logic block attached).
+* [2026-02-04](https://github.com/Anuken/Mindustry/commit/025ac78e27bcf595ecc92192b27499fc7ddf6d5a) The `drawflush` instruction always clears the graphic buffer, even if the argument doesn't represent a valid display.
+* [2026-01-16](https://github.com/Anuken/Mindustry/commit/f4fb105adc6e815eb1709ee70e382638626c64ab) The instruction accumulator is not decreased when an instruction yields. Guarantees that a `wait` instruction with a non-zero argument accumulates the number of instructions corresponding to the length of the wait to be run on the next frame update, regardless of the frame rate.
 * [2026-01-15](https://github.com/Anuken/Mindustry/commit/f0186853ecd8743138c3cae6f2e170b709b8ed1d) New sensable LAccess property `@maxUnits`. Returns the maximum number of units that a team can have. Can only be sensed from cores.
 * [2026-01-14](https://github.com/Anuken/Mindustry/commit/120fe619809ccefa0144fe04a5046f7c006e9a79) A `wait` instruction with a zero argument yields (ends the execution of the current tick), but is not executed again. Before this change, `wait 0` didn't yield and was equivalent to a `noop`.
 * [2025-12-28](https://github.com/Anuken/Mindustry/commit/1a89fc9f8e441f746849341b5486343aab72a901) Allows displays to be used with `draw image` (draws the contents of another display on the current one).
