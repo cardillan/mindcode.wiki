@@ -1,10 +1,19 @@
-This wiki page documents changes to Mindustry Logic here, as they appear in the main branch. Listed are changes that affect compilers (new instructions, new properties, new built-in variables and so on). Minor bug fixes, especially when the bug hasn't been part of a release, aren't included. 
+This wiki page documents changes to Mindustry Logic here, as they appear in the main branch. Listed are changes that affect compilers (new instructions, new properties, new built-in variables and so on). Minor bug fixes, especially when the bug hasn't been part of a release, aren't included.
 
 I (cardillan) will update this page on a best-effort basis when new commits appear on Mindustry's main branch. Feel free to update the page to correct inaccuracies, omissions and errors, or use the [discussion page](https://github.com/cardillan/mindcode/discussions/217) for discussions.
 
 Listed chronologically in descending order on a best-effort basis, starting from the last release of Mindustry 7 (v146). Dates link to the relevant commit.
 
 ### Latest BE
+
+* [2026-02-28](https://github.com/Anuken/Mindustry/commit/f9fa92afc12123beedbee018df44d199deb4ef56) `LogicBlock.accumulator` is stored in map save and restored on a map load.
+* [2026-02-27](https://github.com/Anuken/Mindustry/commit/6ad8d060159178345b47831b5521b701f4530439) The time already waited for a running `wait` instruction is stored in map save and restored on a map load. 
+
+### 2026-02-16 [v8 Build 155.4 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v155.4)
+
+No changes.
+
+### 2026-02-09 [v8 Build 155 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v155)
 
 * [2026-02-08](https://github.com/Anuken/Mindustry/commit/47d28c0d20aada30b9a3a32f39e122ba0e3e14cb) New sensable LAccess properties `@buildX`, `@buildY`, `@building`, `@breaking`, `@selectedBlock` and `@selectedRotation`.
 * [2026-02-07](https://github.com/Anuken/Mindustry/commit/67d3a9feb00571fd9f29ed43daca0daa4cfd0cb2) Added the ability to run code on a map objective completion (note this means the code runs without a logic block attached).
