@@ -8,11 +8,20 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 No changes.
 
+### 2026-04-09 [v8 Build 157 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v157)
+
+* [2026-04-03](https://github.com/Anuken/Mindustry/commit/db3cf1fba322d20c74efa25fbadcc0b17916bb8e) when `read` fails, the output variable is set to `null`. 
+* [2026-03-31](https://github.com/Anuken/Mindustry/commit/b3e009b6b4100b15f46cbd6a78f82334cbd1805b) fixed the comparison in the `jump strictEqual` instruction (previously compared references, replaced by the `equals()` method - the same as `op strictEqual`). 
+
+### 2026-03-27 [v8 Build 156.2 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v156.2)
+
+No changes.
+
 ### 2026-03-23 [v8 Build 156 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v156)
 
-* [2026-03-21](https://github.com/Anuken/Mindustry/commit/2bfe73da576b2aafff1b39d99943094378c4e4ed) the length of serialized byte arrays limited to 40,000. This puts a limit on the maximum size of a serialized processor configuration, which contains the processor's code, linked blocks and variable values. 
-* [2026-03-15](https://github.com/Anuken/Mindustry/commit/5c7415da1f681f1befb720b162cde798cc24abb2) new `disablePausing` game rule. 
-* [2026-03-15](https://github.com/Anuken/Mindustry/commit/26175c65b3b76f5703125f7ac6f4097345d6d5a7) new `large-canvas` block (increases the maximm possible size of a lookup array based on block names). 
+* [2026-03-21](https://github.com/Anuken/Mindustry/commit/2bfe73da576b2aafff1b39d99943094378c4e4ed) the length of serialized byte arrays limited to 40,000. This puts a limit on the maximum size of a serialized processor configuration, which contains the processor's code, linked blocks and variable values.
+* [2026-03-20](https://github.com/Anuken/Mindustry/commit/5c7415da1f681f1befb720b162cde798cc24abb2) new `disablePausing` game rule.
+* [2026-03-15](https://github.com/Anuken/Mindustry/commit/26175c65b3b76f5703125f7ac6f4097345d6d5a7) new `large-canvas` block (increases the maximm possible size of a lookup array based on block names).
 * [2026-02-28](https://github.com/Anuken/Mindustry/commit/f9fa92afc12123beedbee018df44d199deb4ef56) `LogicBlock.accumulator` is stored in map save and restored on a map load.
 * [2026-02-27](https://github.com/Anuken/Mindustry/commit/6ad8d060159178345b47831b5521b701f4530439) The time already waited for a running `wait` instruction is stored in map save and restored on a map load.
 
