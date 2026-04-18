@@ -6,16 +6,16 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
-No changes.
+* [2026-04-18](https://github.com/Anuken/Mindustry/commit/2ddf32f7185d3aef5533e6e8f279c40f06cf83a5) renamed LAccess properties `@lifetime` to `@bulletLifetime` and `@time` to `@bulletTime`. 
 
-### 2026-04-09 [v8 Build 157.3](https://github.com/Anuken/Mindustry/releases/tag/v157.3)
+### 2026-04-17 [v8 Build 157.3](https://github.com/Anuken/Mindustry/releases/tag/v157.3)
 
 * [2026-04-17](https://github.com/Anuken/Mindustry/commit/3d691529dda10ac926eb846d939e62c8218f2f01):
   * New `bullet` (Spawn Bullet) instruction.
   * New sensable LAccess properties `@pingX`, `@pingY` and `@pingText`. To be sensed from a unit controlled by a player; return the coordinates and the text message of the last ping.
-  * New settable properties `@lifetime` and `@time` on bullets.
+  * New settable properties `@lifetime` and `@time` on bullets (the `@time` property can't be sensed due to collision with the `@time` global variable).
 
-### 2026-04-09 [v8 Build 157.2](https://github.com/Anuken/Mindustry/releases/tag/v157.2)
+### 2026-04-15 [v8 Build 157.2](https://github.com/Anuken/Mindustry/releases/tag/v157.2)
 
 No changes.
 
