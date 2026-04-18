@@ -8,10 +8,21 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 No changes.
 
+### 2026-04-09 [v8 Build 157.3](https://github.com/Anuken/Mindustry/releases/tag/v157.3)
+
+* [2026-04-17](https://github.com/Anuken/Mindustry/commit/3d691529dda10ac926eb846d939e62c8218f2f01):
+  * New `bullet` (Spawn Bullet) instruction.
+  * New sensable LAccess properties `@pingX`, `@pingY` and `@pingText`. To be sensed from a unit controlled by a player; return the coordinates and the text message of the last ping.
+  * New settable properties `@lifetime` and `@time` on bullets.
+
+### 2026-04-09 [v8 Build 157.2](https://github.com/Anuken/Mindustry/releases/tag/v157.2)
+
+No changes.
+
 ### 2026-04-09 [v8 Build 157 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v157)
 
-* [2026-04-03](https://github.com/Anuken/Mindustry/commit/db3cf1fba322d20c74efa25fbadcc0b17916bb8e) when `read` fails, the output variable is set to `null`. 
-* [2026-03-31](https://github.com/Anuken/Mindustry/commit/b3e009b6b4100b15f46cbd6a78f82334cbd1805b) fixed the comparison in the `jump strictEqual` instruction (previously compared references, replaced by the `equals()` method - the same as `op strictEqual`). 
+* [2026-04-03](https://github.com/Anuken/Mindustry/commit/db3cf1fba322d20c74efa25fbadcc0b17916bb8e) when `read` fails, the output variable is set to `null`.
+* [2026-03-31](https://github.com/Anuken/Mindustry/commit/b3e009b6b4100b15f46cbd6a78f82334cbd1805b) fixed the comparison in the `jump strictEqual` instruction (previously compared references, replaced by the `equals()` method - the same as `op strictEqual`).
 
 ### 2026-03-27 [v8 Build 156.2 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v156.2)
 
