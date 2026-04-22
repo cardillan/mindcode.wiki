@@ -6,6 +6,11 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
+No changes.
+
+### 2026-04-22 [v8 Build 157.4](https://github.com/Anuken/Mindustry/releases/tag/v157.4)
+
+* [2026-04-22](https://github.com/Anuken/Mindustry/commit/9b55f270dbbc5ba603f7333e6b57e86fdd86dcc1) new mlog keywords for the `query` instruction (`circle`, `rectangle`).
 * [2026-04-20](https://github.com/Anuken/Mindustry/commit/9b55f270dbbc5ba603f7333e6b57e86fdd86dcc1) new privileged `query` instruction generating a list of objects within a specific area. New `@queries` object holding the results produced by the instruction.
 * [2026-04-18](https://github.com/Anuken/Mindustry/commit/2ddf32f7185d3aef5533e6e8f279c40f06cf83a5) renamed LAccess properties `@lifetime` to `@bulletLifetime` and `@time` to `@bulletTime`.
 
