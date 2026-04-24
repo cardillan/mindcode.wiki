@@ -6,7 +6,7 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
-No changes.
+* [2026-04-24](https://github.com/Anuken/Mindustry/commit/12a9ced0700859a3292dc48a41262c640d03d53c) it is possible to sense `@armor` and `@range` on unit types.
 
 ### 2026-04-22 [v8 Build 157.4](https://github.com/Anuken/Mindustry/releases/tag/v157.4)
 
