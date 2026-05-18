@@ -6,6 +6,8 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
+* [2026-05-18](https://github.com/Anuken/Mindustry/commit/986e99a4c5eeedc04de54d0061d66f0e4590acdd) and [2026-05-18](https://github.com/Anuken/Mindustry/commit/d2dbc5e7d596e9ec757d0cb5a9de20f8fdc54db6) logic block configuration size (consisting of compressed mlog code and processor links configuration) is limited to 16,000 bytes.
+* [2026-05-14](https://github.com/Anuken/Mindustry/commit/622c449a553ecdb0ef67485705444bf90a646536) `format` instruction textbuffer length limit change: the formatting is performed first and then the text buffer is truncated at 400 characters. 
 * [2026-04-24](https://github.com/Anuken/Mindustry/commit/12a9ced0700859a3292dc48a41262c640d03d53c) it is possible to sense `@armor` and `@range` on unit types.
 
 ### 2026-04-22 [v8 Build 157.4](https://github.com/Anuken/Mindustry/releases/tag/v157.4)
