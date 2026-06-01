@@ -7,7 +7,7 @@ Listed chronologically in descending order on a best-effort basis, starting from
 ### Latest BE
 
 * [2026-05-18](https://github.com/Anuken/Mindustry/commit/986e99a4c5eeedc04de54d0061d66f0e4590acdd) and [2026-05-18](https://github.com/Anuken/Mindustry/commit/d2dbc5e7d596e9ec757d0cb5a9de20f8fdc54db6) logic block configuration size (consisting of compressed mlog code and processor links configuration) is limited to 16,000 bytes.
-* [2026-05-14](https://github.com/Anuken/Mindustry/commit/622c449a553ecdb0ef67485705444bf90a646536) `format` instruction textbuffer length limit change: the formatting is performed first and then the text buffer is truncated at 400 characters. 
+* [2026-05-14](https://github.com/Anuken/Mindustry/commit/622c449a553ecdb0ef67485705444bf90a646536) `format` instruction textbuffer length limit change: the formatting is performed first and then the text buffer is truncated at 400 characters.
 * [2026-04-24](https://github.com/Anuken/Mindustry/commit/12a9ced0700859a3292dc48a41262c640d03d53c) it is possible to sense `@armor` and `@range` on unit types.
 
 ### 2026-04-22 [v8 Build 157.4](https://github.com/Anuken/Mindustry/releases/tag/v157.4)
@@ -54,7 +54,9 @@ No changes.
 * [2026-02-07](https://github.com/Anuken/Mindustry/commit/67d3a9feb00571fd9f29ed43daca0daa4cfd0cb2) Added the ability to run code on a map objective completion (note this means the code runs without a logic block attached).
 * [2026-02-04](https://github.com/Anuken/Mindustry/commit/025ac78e27bcf595ecc92192b27499fc7ddf6d5a) The `drawflush` instruction always clears the graphic buffer, even if the argument doesn't represent a valid display.
 * [2026-01-16](https://github.com/Anuken/Mindustry/commit/f4fb105adc6e815eb1709ee70e382638626c64ab) The instruction accumulator is not decreased when an instruction yields. Guarantees that a `wait` instruction with a non-zero argument accumulates the number of instructions corresponding to the length of the wait to be run on the next frame update, regardless of the frame rate.
-* [2026-01-15](https://github.com/Anuken/Mindustry/commit/f0186853ecd8743138c3cae6f2e170b709b8ed1d) New sensable LAccess property `@maxUnits`. Returns the maximum number of units that a team can have. Can only be sensed from cores.
+* [2026-01-15](https://github.com/Anuken/Mindustry/commit/f0186853ecd8743138c3cae6f2e170b709b8ed1d)
+  * New sensable LAccess property `@maxUnits`. Returns the maximum number of units that a team can have. Can only be sensed from cores.
+  * The number of active units of a given type can be read by sensing the unit type from a core. 
 * [2026-01-14](https://github.com/Anuken/Mindustry/commit/120fe619809ccefa0144fe04a5046f7c006e9a79) A `wait` instruction with a zero argument yields (ends the execution of the current tick), but is not executed again. Before this change, `wait 0` didn't yield and was equivalent to a `noop`.
 * [2025-12-28](https://github.com/Anuken/Mindustry/commit/1a89fc9f8e441f746849341b5486343aab72a901) Allows displays to be used with `draw image` (draws the contents of another display on the current one).
 * [2025-12-28](https://github.com/Anuken/Mindustry/commit/59c3b18a6f53edffbb3422c646ac6e0d3bf3dbf1) Allows textures/quad markers to use content or logic displays as their texture.
