@@ -6,7 +6,9 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
-* [2026-05-30](https://github.com/Anuken/Mindustry/commit/e11ada7ef22ab85910b235cb411a615359c51e15) new privileged `playmusic` instruction. Takes the name of the music file to play as a string.
+* [2026-06-29](https://github.com/Anuken/Mindustry/commit/c423d24834598bf67b5a0d44ab4f921a94426ace) New sensable `LAccess` property `@flying`.
+* [2026-06-21](https://github.com/Anuken/Mindustry/commit/fc867d38e6cadf2ce3eb0e46e8456bd67cef8c65) The `status` instruction now accepts even hidden statuses.
+* [2026-05-30](https://github.com/Anuken/Mindustry/commit/e11ada7ef22ab85910b235cb411a615359c51e15) New privileged `playmusic` instruction. Takes the name of the music file to play as a string.
 
 ### 2026-05-25 [v8 Build 158.1](https://github.com/Anuken/Mindustry/releases/tag/v158.1)
 
@@ -14,21 +16,21 @@ No changes.
 
 ### 2026-05-24 [v8 Build 158](https://github.com/Anuken/Mindustry/releases/tag/v158)
 
-* [2026-05-18](https://github.com/Anuken/Mindustry/commit/986e99a4c5eeedc04de54d0061d66f0e4590acdd) and [2026-05-18](https://github.com/Anuken/Mindustry/commit/d2dbc5e7d596e9ec757d0cb5a9de20f8fdc54db6) logic block configuration size (consisting of compressed mlog code and processor links configuration) is limited to 16,000 bytes.
+* [2026-05-18](https://github.com/Anuken/Mindustry/commit/986e99a4c5eeedc04de54d0061d66f0e4590acdd) and [2026-05-18](https://github.com/Anuken/Mindustry/commit/d2dbc5e7d596e9ec757d0cb5a9de20f8fdc54db6) Logic block configuration size (consisting of compressed mlog code and processor links configuration) is limited to 16,000 bytes.
 * [2026-05-14](https://github.com/Anuken/Mindustry/commit/622c449a553ecdb0ef67485705444bf90a646536) `format` instruction textbuffer length limit change: the formatting is performed first and then the text buffer is truncated at 400 characters.
-* [2026-04-24](https://github.com/Anuken/Mindustry/commit/12a9ced0700859a3292dc48a41262c640d03d53c) it is possible to sense `@armor` and `@range` on unit types.
+* [2026-04-24](https://github.com/Anuken/Mindustry/commit/12a9ced0700859a3292dc48a41262c640d03d53c) It is possible to sense `@armor` and `@range` on unit types.
 
 ### 2026-04-22 [v8 Build 157.4](https://github.com/Anuken/Mindustry/releases/tag/v157.4)
 
-* [2026-04-22](https://github.com/Anuken/Mindustry/commit/9b55f270dbbc5ba603f7333e6b57e86fdd86dcc1) new mlog keywords for the `query` instruction (`circle`, `rectangle`).
-* [2026-04-20](https://github.com/Anuken/Mindustry/commit/9b55f270dbbc5ba603f7333e6b57e86fdd86dcc1) new privileged `query` instruction generating a list of objects within a specific area. New `@queries` object holding the results produced by the instruction.
-* [2026-04-18](https://github.com/Anuken/Mindustry/commit/2ddf32f7185d3aef5533e6e8f279c40f06cf83a5) renamed LAccess properties `@lifetime` to `@bulletLifetime` and `@time` to `@bulletTime`.
+* [2026-04-22](https://github.com/Anuken/Mindustry/commit/9b55f270dbbc5ba603f7333e6b57e86fdd86dcc1) New mlog keywords for the `query` instruction (`circle`, `rectangle`).
+* [2026-04-20](https://github.com/Anuken/Mindustry/commit/9b55f270dbbc5ba603f7333e6b57e86fdd86dcc1) New privileged `query` instruction generating a list of objects within a specific area. New `@queries` object holding the results produced by the instruction.
+* [2026-04-18](https://github.com/Anuken/Mindustry/commit/2ddf32f7185d3aef5533e6e8f279c40f06cf83a5) Renamed `LAccess` properties `@lifetime` to `@bulletLifetime` and `@time` to `@bulletTime`.
 
 ### 2026-04-17 [v8 Build 157.3](https://github.com/Anuken/Mindustry/releases/tag/v157.3)
 
 * [2026-04-17](https://github.com/Anuken/Mindustry/commit/3d691529dda10ac926eb846d939e62c8218f2f01):
   * New `bullet` (Spawn Bullet) instruction.
-  * New sensable LAccess properties `@pingX`, `@pingY` and `@pingText`. To be sensed from a unit controlled by a player; return the coordinates and the text message of the last ping.
+  * New sensable `LAccess` properties `@pingX`, `@pingY` and `@pingText`. To be sensed from a unit controlled by a player; return the coordinates and the text message of the last ping.
   * New settable properties `@lifetime` and `@time` on bullets (the `@time` property can't be sensed due to collision with the `@time` global variable).
 
 ### 2026-04-15 [v8 Build 157.2](https://github.com/Anuken/Mindustry/releases/tag/v157.2)
@@ -37,8 +39,8 @@ No changes.
 
 ### 2026-04-09 [v8 Build 157 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v157)
 
-* [2026-04-03](https://github.com/Anuken/Mindustry/commit/db3cf1fba322d20c74efa25fbadcc0b17916bb8e) when `read` fails, the output variable is set to `null`.
-* [2026-03-31](https://github.com/Anuken/Mindustry/commit/b3e009b6b4100b15f46cbd6a78f82334cbd1805b) fixed the comparison in the `jump strictEqual` instruction (previously compared references, replaced by the `equals()` method - the same as `op strictEqual`).
+* [2026-04-03](https://github.com/Anuken/Mindustry/commit/db3cf1fba322d20c74efa25fbadcc0b17916bb8e) When `read` fails, the output variable is set to `null`.
+* [2026-03-31](https://github.com/Anuken/Mindustry/commit/b3e009b6b4100b15f46cbd6a78f82334cbd1805b) Fixed the comparison in the `jump strictEqual` instruction (previously compared references, replaced by the `equals()` method - the same as `op strictEqual`).
 
 ### 2026-03-27 [v8 Build 156.2 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v156.2)
 
@@ -46,9 +48,9 @@ No changes.
 
 ### 2026-03-23 [v8 Build 156 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v156)
 
-* [2026-03-21](https://github.com/Anuken/Mindustry/commit/2bfe73da576b2aafff1b39d99943094378c4e4ed) the length of serialized byte arrays limited to 40,000. This puts a limit on the maximum size of a serialized processor configuration, which contains the processor's code, linked blocks and variable values.
-* [2026-03-20](https://github.com/Anuken/Mindustry/commit/5c7415da1f681f1befb720b162cde798cc24abb2) new `disablePausing` game rule.
-* [2026-03-15](https://github.com/Anuken/Mindustry/commit/26175c65b3b76f5703125f7ac6f4097345d6d5a7) new `large-canvas` block (increases the maximm possible size of a lookup array based on block names).
+* [2026-03-21](https://github.com/Anuken/Mindustry/commit/2bfe73da576b2aafff1b39d99943094378c4e4ed) The length of serialized byte arrays limited to 40,000. This puts a limit on the maximum size of a serialized processor configuration, which contains the processor's code, linked blocks and variable values.
+* [2026-03-20](https://github.com/Anuken/Mindustry/commit/5c7415da1f681f1befb720b162cde798cc24abb2) New `disablePausing` game rule.
+* [2026-03-15](https://github.com/Anuken/Mindustry/commit/26175c65b3b76f5703125f7ac6f4097345d6d5a7) New `large-canvas` block (increases the maximm possible size of a lookup array based on block names).
 * [2026-02-28](https://github.com/Anuken/Mindustry/commit/f9fa92afc12123beedbee018df44d199deb4ef56) `LogicBlock.accumulator` is stored in map save and restored on a map load.
 * [2026-02-27](https://github.com/Anuken/Mindustry/commit/6ad8d060159178345b47831b5521b701f4530439) The time already waited for a running `wait` instruction is stored in map save and restored on a map load.
 
@@ -58,12 +60,12 @@ No changes.
 
 ### 2026-02-09 [v8 Build 155 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v155)
 
-* [2026-02-08](https://github.com/Anuken/Mindustry/commit/47d28c0d20aada30b9a3a32f39e122ba0e3e14cb) New sensable LAccess properties `@buildX`, `@buildY`, `@building`, `@breaking`, `@selectedBlock` and `@selectedRotation`.
+* [2026-02-08](https://github.com/Anuken/Mindustry/commit/47d28c0d20aada30b9a3a32f39e122ba0e3e14cb) New sensable `LAccess` properties `@buildX`, `@buildY`, `@building`, `@breaking`, `@selectedBlock` and `@selectedRotation`.
 * [2026-02-07](https://github.com/Anuken/Mindustry/commit/67d3a9feb00571fd9f29ed43daca0daa4cfd0cb2) Added the ability to run code on a map objective completion (note this means the code runs without a logic block attached).
 * [2026-02-04](https://github.com/Anuken/Mindustry/commit/025ac78e27bcf595ecc92192b27499fc7ddf6d5a) The `drawflush` instruction always clears the graphic buffer, even if the argument doesn't represent a valid display.
 * [2026-01-16](https://github.com/Anuken/Mindustry/commit/f4fb105adc6e815eb1709ee70e382638626c64ab) The instruction accumulator is not decreased when an instruction yields. Guarantees that a `wait` instruction with a non-zero argument accumulates the number of instructions corresponding to the length of the wait to be run on the next frame update, regardless of the frame rate.
 * [2026-01-15](https://github.com/Anuken/Mindustry/commit/f0186853ecd8743138c3cae6f2e170b709b8ed1d)
-  * New sensable LAccess property `@maxUnits`. Returns the maximum number of units that a team can have. Can only be sensed from cores.
+  * New sensable `LAccess` property `@maxUnits`. Returns the maximum number of units that a team can have. Can only be sensed from cores.
   * The number of active units of a given type can be read by sensing the unit type from a core.
 * [2026-01-14](https://github.com/Anuken/Mindustry/commit/120fe619809ccefa0144fe04a5046f7c006e9a79) A `wait` instruction with a zero argument yields (ends the execution of the current tick), but is not executed again. Before this change, `wait 0` didn't yield and was equivalent to a `noop`.
 * [2025-12-28](https://github.com/Anuken/Mindustry/commit/1a89fc9f8e441f746849341b5486343aab72a901) Allows displays to be used with `draw image` (draws the contents of another display on the current one).
@@ -89,9 +91,9 @@ No changes.
 ### 2025-07-23 [v8 Build 150 - Beta](https://github.com/Anuken/Mindustry/releases/tag/v150)
 
 * [2025-07-18](https://github.com/Anuken/Mindustry/commit/549fa1a065a021b1c2530b38a475bdc764ba4790) Assigning a non-numeric value to `@counter` is now effectively ignored.
-* [2025-07-10](https://github.com/Anuken/Mindustry/commit/1283355f300548f7fcc35db834ceabe435ba4f5e) the `@bufferUsage` LAccess property has been renamed to `@bufferSize`.
-* [2025-07-10](https://github.com/Anuken/Mindustry/commit/26b349e5dde7d14dc4ce69b0d8efcbcdd65133ed) the `read` and `write` instruction now recognize the `LReadable` and `LWritable` interface, making is possible for mods to integrate their objects with `read`/`write` logic.
-* [2025-07-06](https://github.com/Anuken/Mindustry/commit/3d3507dec94b122e34b58a221f5eac8a57771453) the `control` instruction can control any block in the processor's range, not just blocks directly linked to it.
+* [2025-07-10](https://github.com/Anuken/Mindustry/commit/1283355f300548f7fcc35db834ceabe435ba4f5e) The `@bufferUsage` `LAccess` property has been renamed to `@bufferSize`.
+* [2025-07-10](https://github.com/Anuken/Mindustry/commit/26b349e5dde7d14dc4ce69b0d8efcbcdd65133ed) The `read` and `write` instruction now recognize the `LReadable` and `LWritable` interface, making is possible for mods to integrate their objects with `read`/`write` logic.
+* [2025-07-06](https://github.com/Anuken/Mindustry/commit/3d3507dec94b122e34b58a221f5eac8a57771453) The `control` instruction can control any block in the processor's range, not just blocks directly linked to it.
 * [2025-07-03](https://github.com/Anuken/Mindustry/commit/0852a61caad509ab80e55492a64cf901dcd76220) `read` can access individual characters within a message block. A UTF-16 value of the character is returned. When the index is out of range, returns `null`. The size of the text in the message box can be sensed using `@bufferUsage`.
 * [2025-07-02](https://github.com/Anuken/Mindustry/commit/835c8b4a6ce5c92260036f052b89d75b18e9f58d)
   * The text alignment in `draw print` is no longer an instruction keyword, but a variable. Supported alignments are mlog variables, such as `@bottomLeft` or `@center`.
@@ -122,8 +124,8 @@ No changes.
 * [2025-04-08](https://github.com/Anuken/Mindustry/commit/ba21959c15b7e3148deaa51eedb0139028128ee3) `sensor @size` returns the length of a string value.
 * [2025-04-04](https://github.com/Anuken/Mindustry/commit/923a66863183a88b1590c8c542509c221980f421) `read` can access characters within string values. A UTF-16 value of the character is returned. When the index is out of range, returns `null`.
 * [2025-04-04](https://github.com/Anuken/Mindustry/commit/6a21b12b11756fd366a6cfe62e17a01da3848cc5) New sensable property `@memoryCapacity`.
-* [2025-04-04](https://github.com/Anuken/Mindustry/commit/bd0436bbffa9e64a436c5af6b37ea1383fb3685d) fixes a bug which prevented parsing of numeric literal giving the value of `-(2^31)` in any form (decimal, float, hex, binary). This value still can't be parsed when expressed as an unsigned 64bit integer (i.e. `0xFFFFFFFF80000000` or the corresponding value in binary).
-* [2025-03-04](https://github.com/Anuken/Mindustry/commit/96ca7f797fd0f1028e603a8b0d86bb46eb463a1d) instruction scheduling change: all the accumulator capacity is used in each tick.
+* [2025-04-04](https://github.com/Anuken/Mindustry/commit/bd0436bbffa9e64a436c5af6b37ea1383fb3685d) Fixes a bug which prevented parsing of numeric literal giving the value of `-(2^31)` in any form (decimal, float, hex, binary). This value still can't be parsed when expressed as an unsigned 64bit integer (i.e. `0xFFFFFFFF80000000` or the corresponding value in binary).
+* [2025-03-04](https://github.com/Anuken/Mindustry/commit/96ca7f797fd0f1028e603a8b0d86bb46eb463a1d) Instruction scheduling change: all the accumulator capacity is used in each tick.
 * [2025-02-09](https://github.com/Anuken/Mindustry/commit/b0f27c94bc18e756db3de6a4a73f5b6d82bebaa9) `read` and `write` can access existing variables by name (including `@counter`) from other processors.
 * [2025-02-06](https://github.com/Anuken/Mindustry/commit/108b101669dc14edd4ac4c853a12be5678114190) New sensable properties `@totalPayload` and `@payloadCapacity`, objects and units can be sensed to see whether they hold a payload contents (similarly to sensing whether they hold items/liquids).
 * [2025-02-06](https://github.com/Anuken/Mindustry/commit/9801dbdfd277009ba7553d098cb347eb65907e4f) New LogicRule `canGameOver`
