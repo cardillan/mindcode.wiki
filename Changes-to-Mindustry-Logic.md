@@ -6,6 +6,15 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
+No changes.
+
+### 2026-07-07 [v8 Build 159.1](https://github.com/Anuken/Mindustry/releases/tag/v159.1)
+
+No changes.
+
+### 2026-07-07 [v8 Build 159](https://github.com/Anuken/Mindustry/releases/tag/v159)
+
+* [2026-07-06](https://github.com/Anuken/Mindustry/commit/5e78db1a11aa68707aafd5a8d516c22fa67c5bef) Linked blocks can be read from remote processors using a link name or a numerical index with the `read` instruction.
 * [2026-06-29](https://github.com/Anuken/Mindustry/commit/c423d24834598bf67b5a0d44ab4f921a94426ace) New sensable `LAccess` property `@flying`.
 * [2026-06-21](https://github.com/Anuken/Mindustry/commit/fc867d38e6cadf2ce3eb0e46e8456bd67cef8c65) The `status` instruction now accepts even hidden statuses.
 * [2026-05-30](https://github.com/Anuken/Mindustry/commit/e11ada7ef22ab85910b235cb411a615359c51e15) New privileged `playmusic` instruction. Takes the name of the music file to play as a string.
