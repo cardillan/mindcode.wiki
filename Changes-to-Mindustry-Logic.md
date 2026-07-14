@@ -8,7 +8,12 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 No changes.
 
-### 2026-07-07 [v8 Build 159.1](https://github.com/Anuken/Mindustry/releases/tag/v159.1)
+### 2026-07-13 [v8 Build 159.5](https://github.com/Anuken/Mindustry/releases/tag/v159.5)
+ 
+* [2026-07-13](https://github.com/Anuken/Mindustry/commit/282f21e90342cfb3f1021df6cabd4e4e5b5bf2ac) New logic rule `musicVolume`.
+* [2026-07-09](https://github.com/Anuken/Mindustry/commit/38fd53b544ed9a729cf1db7faf08ff29e16d2415) New `effect` parameter of the `spawn` instruction.
+
+### 2026-07-11 [v8 Build 159.3](https://github.com/Anuken/Mindustry/releases/tag/v159.3)
 
 No changes.
 
