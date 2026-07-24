@@ -6,10 +6,17 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
+* [2026-07-24](https://github.com/Anuken/Mindustry/commit/0fb3c6183e314e5b08fefc4b8da273c96f9f0e2d):
+  * The `status` instruction now takes the staus as a built-in variable (e.g., `@status-wet`) instead of a status fixed keyword (`wet`). Old code is updated to use new built-in variables.
+  * The `setprop` instruction now also accepts a status and its duration.
+  * It is possible to sense a status on units using the built-in status variables. The returned value is the remaining duration of the status.
+
+### 2026-07-19 [v8 Build 159.7](https://github.com/Anuken/Mindustry/releases/tag/v159.7)
+
 No changes.
 
 ### 2026-07-13 [v8 Build 159.5](https://github.com/Anuken/Mindustry/releases/tag/v159.5)
- 
+
 * [2026-07-13](https://github.com/Anuken/Mindustry/commit/282f21e90342cfb3f1021df6cabd4e4e5b5bf2ac) New logic rule `musicVolume`.
 * [2026-07-09](https://github.com/Anuken/Mindustry/commit/38fd53b544ed9a729cf1db7faf08ff29e16d2415) New `effect` parameter of the `spawn` instruction.
 
