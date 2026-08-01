@@ -6,6 +6,7 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
+* [2026-08-01](https://github.com/Anuken/Mindustry/commit/2ca5d373d5a8018cb23d6a35c3ec4c09e4ced4e8) several new modes for the `cutscene` instruction.
 * [2026-07-24](https://github.com/Anuken/Mindustry/commit/0fb3c6183e314e5b08fefc4b8da273c96f9f0e2d):
   * The `status` instruction now takes the staus as a built-in variable (e.g., `@status-wet`) instead of a status fixed keyword (`wet`). Old code is updated to use new built-in variables.
   * The `setprop` instruction now also accepts a status and its duration.
