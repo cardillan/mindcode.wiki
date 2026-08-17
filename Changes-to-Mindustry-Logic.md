@@ -6,6 +6,7 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ### Latest BE
 
+* [2026-08-08](https://github.com/Anuken/Mindustry/commit/53dba45410e6bd981b8276d610946405a2f7b0e5) It is now possible to sense `@memoryCapacity` on blocks (such as `@memory-cell`), not just buildings.
 * [2026-08-01](https://github.com/Anuken/Mindustry/commit/caa6801ec421dae00e60c9983c3966fbd03babea) `setrate` and `@ipt` are available to non-privileged processors.
 * [2026-08-01](https://github.com/Anuken/Mindustry/commit/2ca5d373d5a8018cb23d6a35c3ec4c09e4ced4e8) Several new modes for the `cutscene` instruction.
 * [2026-07-24](https://github.com/Anuken/Mindustry/commit/0fb3c6183e314e5b08fefc4b8da273c96f9f0e2d)
