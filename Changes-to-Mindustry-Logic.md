@@ -4,8 +4,13 @@ I (cardillan) will update this page on a best-effort basis when new commits appe
 
 Listed chronologically in descending order on a best-effort basis, starting from the last release of Mindustry 7 (v146). Dates link to the relevant commit.
 
-### Latest BE
+### 2026-09-11 [v8 Build 160.1](https://github.com/Anuken/Mindustry/releases/tag/v160.1)
 
+No changes.
+
+### 2026-09-11 [v8 Build 160](https://github.com/Anuken/Mindustry/releases/tag/v160)
+
+* [2026-09-08](https://github.com/Anuken/Mindustry/commit/12157feeca85e527c898cf0b4d766352392d8e76) Unicode escape sequences (`\uXXXX`) are also supported in string literals.
 * [2026-09-08](https://github.com/Anuken/Mindustry/commit/04452e6ba80fd5cba59068c1996d15dcbce063a4) and [2026-09-08](https://github.com/Anuken/Mindustry/commit/cf8b1c6b34a993688615c7ea020810de754745d6) The `\"`, `\n` and `\\` escape sequences are supported in string literals. When the backslash is not followed by one of these three characters, it is interpreted as a regular character.
 * [2026-09-02](https://github.com/Anuken/Mindustry/commit/fac33d08d78bbfb8f5f16a0b0e419c1ac2556b14) Allows memory blocks to store objects.
 * [2026-08-30](https://github.com/Anuken/Mindustry/commit/4df53b8e04d1a23be5c852595f9ee298f26d8557) Draw commands in displays used as a source for the `draw image` operation are processed before thier content is drawn, even if the display is off-screen.
