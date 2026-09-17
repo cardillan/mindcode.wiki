@@ -4,6 +4,24 @@ I (cardillan) will update this page on a best-effort basis when new commits appe
 
 Listed chronologically in descending order on a best-effort basis, starting from the last release of Mindustry 7 (v146). Dates link to the relevant commit.
 
+## Mindustry 9
+
+* [2026-08-26](https://github.com/Anuken/Mindustry/commit/9f0bd7f579b336b33b31f95d135653f8d16573bf) Allow world processors to configure and sense bridges/nodes/mass drivers.
+
+## Mindustry 8
+
+### 2026-09-14 [v8 Build 160.4](https://github.com/Anuken/Mindustry/releases/tag/v160.4)
+
+No changes.
+
+### 2026-09-13 [v8 Build 160.3](https://github.com/Anuken/Mindustry/releases/tag/v160.3)
+
+No changes.
+
+### 2026-09-12 [v8 Build 160.2](https://github.com/Anuken/Mindustry/releases/tag/v160.2)
+
+* [2026-09-12](https://github.com/Anuken/Mindustry/commit/6df25c8308ab31eb86018556a8dcc55aa41b4afb) Coordinates passed to the world processor `setblock` instruction are truncated insteead of rounded (reverted commit [2026-06-21](https://github.com/Anuken/Mindustry/commit/cc278a3a6ef62784c7d3ab382af76650d0e8d717)).
+
 ### 2026-09-11 [v8 Build 160.1](https://github.com/Anuken/Mindustry/releases/tag/v160.1)
 
 No changes.
@@ -42,6 +60,7 @@ No changes.
 * [2026-07-06](https://github.com/Anuken/Mindustry/commit/5e78db1a11aa68707aafd5a8d516c22fa67c5bef) Linked blocks can be read from remote processors using a link name or a numerical index with the `read` instruction.
 * [2026-06-29](https://github.com/Anuken/Mindustry/commit/c423d24834598bf67b5a0d44ab4f921a94426ace) New sensable `LAccess` property `@flying`.
 * [2026-06-21](https://github.com/Anuken/Mindustry/commit/fc867d38e6cadf2ce3eb0e46e8456bd67cef8c65) The `status` instruction now accepts even hidden statuses.
+* [2026-06-21](https://github.com/Anuken/Mindustry/commit/cc278a3a6ef62784c7d3ab382af76650d0e8d717) Coordinates passed to the world processor `setblock` instruction are rounded instead of trucated.
 * [2026-05-30](https://github.com/Anuken/Mindustry/commit/e11ada7ef22ab85910b235cb411a615359c51e15) New privileged `playmusic` instruction. Takes the name of the music file to play as a string.
 
 ### 2026-05-25 [v8 Build 158.1](https://github.com/Anuken/Mindustry/releases/tag/v158.1)
