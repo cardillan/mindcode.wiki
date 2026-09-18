@@ -10,6 +10,10 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ## Mindustry 8
 
+### Latest BE
+
+* [2026-09-18](https://github.com/Anuken/Mindustry/commit/6500b5b6deb352cdf6a2754afe8d6c87ee6650ae) Fixes the broken parse of unsigned long binary and hexadecimal literals.
+
 ### 2026-09-14 [v8 Build 160.4](https://github.com/Anuken/Mindustry/releases/tag/v160.4)
 
 No changes.
