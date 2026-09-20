@@ -10,10 +10,10 @@ Listed chronologically in descending order on a best-effort basis, starting from
 
 ## Mindustry 8
 
-### Latest BE
+### 2026-09-20 [v8 Build 160.5](https://github.com/Anuken/Mindustry/releases/tag/v160.5)
 
 * [2026-09-19](https://github.com/Anuken/Mindustry/commit/6500b5b6deb352cdf6a2754afe8d6c87ee6650ae) Fixes the mlog parser refusing or incorrectly parsing some decimal numbers. As of now, any number expressed in scientific notation (e.g., `-1.23e+15`) is parsed correctly.
-* [2026-09-18](https://github.com/Anuken/Mindustry/commit/6500b5b6deb352cdf6a2754afe8d6c87ee6650ae) Fixes the mlog parser refusing to parse some long binary and hexadecimal literals. When expressed using a binary or hex literal, any 64-bit number can be parsed, including negative numbers expressed as 2's complement. 
+* [2026-09-18](https://github.com/Anuken/Mindustry/commit/6500b5b6deb352cdf6a2754afe8d6c87ee6650ae) Fixes the mlog parser refusing to parse binary and hexadecimal unsigned literals larger than `Long.MAX_VALUE`. When expressed using a binary or hex literal, _any_ 64-bit number can now be parsed. 
 * [2026-09-15](https://github.com/Anuken/Mindustry/commit/73d586590827e117950bfac624e234b3f08a03c3) Processor's text and graphics buffers are cleared on processor restart.
 
 ### 2026-09-14 [v8 Build 160.4](https://github.com/Anuken/Mindustry/releases/tag/v160.4)
