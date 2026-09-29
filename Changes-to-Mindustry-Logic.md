@@ -26,7 +26,7 @@ No changes.
 
 ### 2026-09-12 [v8 Build 160.2](https://github.com/Anuken/Mindustry/releases/tag/v160.2)
 
-* [2026-09-12](https://github.com/Anuken/Mindustry/commit/6df25c8308ab31eb86018556a8dcc55aa41b4afb) Coordinates passed to the world processor `setblock` instruction are truncated insteead of rounded (reverted commit [2026-06-21](https://github.com/Anuken/Mindustry/commit/cc278a3a6ef62784c7d3ab382af76650d0e8d717)).
+* [2026-09-12](https://github.com/Anuken/Mindustry/commit/6df25c8308ab31eb86018556a8dcc55aa41b4afb) Coordinates passed to the world processor `setblock` instruction are truncated instead of rounded (reverted commit [2026-06-21](https://github.com/Anuken/Mindustry/commit/cc278a3a6ef62784c7d3ab382af76650d0e8d717)).
 
 ### 2026-09-11 [v8 Build 160.1](https://github.com/Anuken/Mindustry/releases/tag/v160.1)
 
@@ -188,10 +188,10 @@ No changes.
 * [2025-04-04](https://github.com/Anuken/Mindustry/commit/bd0436bbffa9e64a436c5af6b37ea1383fb3685d) Fixes a bug which prevented parsing of numeric literal giving the value of `-(2^31)` in any form (decimal, float, hex, binary). This value still can't be parsed when expressed as an unsigned 64bit integer (i.e. `0xFFFFFFFF80000000` or the corresponding value in binary).
 * [2025-03-04](https://github.com/Anuken/Mindustry/commit/96ca7f797fd0f1028e603a8b0d86bb46eb463a1d) Instruction scheduling change: all the accumulator capacity is used in each tick.
 * [2025-02-09](https://github.com/Anuken/Mindustry/commit/b0f27c94bc18e756db3de6a4a73f5b6d82bebaa9) `read` and `write` can access existing variables by name (including `@counter`) from other processors.
-* [2025-02-06](https://github.com/Anuken/Mindustry/commit/108b101669dc14edd4ac4c853a12be5678114190) New sensable properties `@totalPayload` and `@payloadCapacity`, objects and units can be sensed to see whether they hold a payload contents (similarly to sensing whether they hold items/liquids).
+* [2025-02-06](https://github.com/Anuken/Mindustry/commit/108b101669dc14edd4ac4c853a12be5678114190) New sensable properties `@totalPayload` and `@payloadCapacity`, objects and units can be sensed to see whether they hold a payload content (similarly to sensing whether they hold items/liquids).
 * [2025-02-06](https://github.com/Anuken/Mindustry/commit/9801dbdfd277009ba7553d098cb347eb65907e4f) New LogicRule `canGameOver`
 * [2025-02-05](https://github.com/Anuken/Mindustry/commit/d01bc95c05ef55e56f31c9dfccdf332d606be34a) Support for `team` in the `lookup` instruction
-* [2025-02-05](https://github.com/Anuken/Mindustry/commit/c4e25e312f36b1dfaa4dc48fbc080960c7a1ff56) New `printchar` instruction. Takes either a number, which is converted to an UTF-16 character and printed, or a Mindustry content, in which case the corresponding icon is printed.
+* [2025-02-05](https://github.com/Anuken/Mindustry/commit/c4e25e312f36b1dfaa4dc48fbc080960c7a1ff56) New `printchar` instruction. Takes either a number, which is converted to a UTF-16 character and printed, or a Mindustry content, in which case the corresponding icon is printed.
 * [2025-02-04](https://github.com/Anuken/Mindustry/commit/a2f196a50e0bd0692da57b4ba7d53b76ec2302c4) New LogicRule `unitMineSpeed`
 * [2024-11-29](https://github.com/Anuken/Mindustry/commit/18955d6604ed7af440108e474ddd220f2477c3ed) Change in displaying numbers (affects emulators and compile-time evaluation of `print` instructions)
 * [2024-09-15](https://github.com/Anuken/Mindustry/commit/aafdd35796bca850054199499d06ff4aed92b8f5) New `ulocate` building type `shield`.
