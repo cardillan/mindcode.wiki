@@ -37,7 +37,7 @@ No changes.
 * [2026-09-08](https://github.com/Anuken/Mindustry/commit/12157feeca85e527c898cf0b4d766352392d8e76) Unicode escape sequences (`\uXXXX`) are also supported in string literals.
 * [2026-09-08](https://github.com/Anuken/Mindustry/commit/04452e6ba80fd5cba59068c1996d15dcbce063a4) and [2026-09-08](https://github.com/Anuken/Mindustry/commit/cf8b1c6b34a993688615c7ea020810de754745d6) The `\"`, `\n` and `\\` escape sequences are supported in string literals. When the backslash is not followed by one of these three characters, it is interpreted as a regular character.
 * [2026-09-02](https://github.com/Anuken/Mindustry/commit/fac33d08d78bbfb8f5f16a0b0e419c1ac2556b14) Allows memory blocks to store objects.
-* [2026-08-30](https://github.com/Anuken/Mindustry/commit/4df53b8e04d1a23be5c852595f9ee298f26d8557) Draw commands in displays used as a source for the `draw image` operation are processed before thier content is drawn, even if the display is off-screen.
+* [2026-08-30](https://github.com/Anuken/Mindustry/commit/4df53b8e04d1a23be5c852595f9ee298f26d8557) Draw commands in displays used as a source for the `draw image` operation are processed before their content is drawn, even if the display is off-screen.
 * [2026-08-30](https://github.com/Anuken/Mindustry/commit/37bf2d8c2d16b463d8faeb6e181f173a5eb59e54) Allows markers to be used as light sources (new marker type `light`).
 * [2026-08-26](https://github.com/Anuken/Mindustry/commit/17f3d8930020fdd1b2ff1dc27aa61a6ef32370d5) The `@cameraX`, `@cameraY`, `@cameraWidth` and `@cameraHeight` can now only be sensed from a privileged processor. So far, these are the only privileged properties.
 * [2026-08-08](https://github.com/Anuken/Mindustry/commit/53dba45410e6bd981b8276d610946405a2f7b0e5) It is now possible to sense `@memoryCapacity` on blocks (such as `@memory-cell`), not just buildings.
@@ -46,7 +46,7 @@ No changes.
 * [2026-08-01](https://github.com/Anuken/Mindustry/commit/caa6801ec421dae00e60c9983c3966fbd03babea) `setrate` and `@ipt` are available to non-privileged processors.
 * [2026-08-01](https://github.com/Anuken/Mindustry/commit/2ca5d373d5a8018cb23d6a35c3ec4c09e4ced4e8) Several new modes for the `cutscene` instruction.
 * [2026-07-24](https://github.com/Anuken/Mindustry/commit/0fb3c6183e314e5b08fefc4b8da273c96f9f0e2d)
-  * The `status` instruction now takes the staus as a built-in variable (e.g., `@status-wet`) instead of a status fixed keyword (`wet`). The game updates old code stored in processors or imported from the clipboard to the new syntax.
+  * The `status` instruction now takes the status as a built-in variable (e.g., `@status-wet`) instead of a status fixed keyword (`wet`). The game updates old code stored in processors or imported from the clipboard to the new syntax.
   * The `setprop` instruction now also accepts a status and its duration.
   * It is possible to sense a status on units using the built-in status variables. The returned value is the remaining duration of the status.
 
